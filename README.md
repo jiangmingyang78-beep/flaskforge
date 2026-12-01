@@ -46,13 +46,15 @@ All the commands above, plus:
 
 | Command | What it does |
 | --- | --- |
-| `runserver [-h HOST] [-p PORT]` | Dev server (port 8000, autoreload and debugger in development) |
+| `runserver [-h HOST] [-p PORT] [--debug\|--no-debug] [--reload\|--no-reload]` | Dev server (port 8000 by default). Debug defaults to the project configuration; reload defaults to the debug setting. |
 | `makemigrations [-m MSG]` | Create migrations (runs `init` the first time) |
 | `migrate` / `rollback` | Apply / revert migrations |
 | `createsuperuser` | Create an admin user (when `login` is installed) |
 | `test [LABEL...] [pytest args]` | Run the tests with `APP_ENV=testing` (see below) |
 | `check` | Load the app and report blueprints and routes |
 | `shell`, `routes`, `run` | Built-in Flask commands |
+
+For example, `python manage.py runserver --no-reload` disables automatic restarts without changing the debugger setting.
 
 #### Running tests
 
