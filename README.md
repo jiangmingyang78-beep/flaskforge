@@ -110,6 +110,9 @@ tests/               pytest, with app/client fixtures
 wsgi.py Dockerfile .env
 ```
 
+`APP_ENV` selects `development` (the default), `testing`, or `production`.
+Production requires a `SECRET_KEY` set in the environment.
+
 `startapp products` creates an HTML page at `/products/` and a template in
 `apps/products/templates/products/`. With `startapp products --api`, the starter
 route returns JSON at `/api/products/` and no HTML template is generated.
